@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "LaVyNnmVxks=",
+  "success": true,
+  "projectFilePath": "G:\\Knowledge.fs\\src\\KnowledgeLattice.Server\\KnowledgeLattice.Server.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ingted\\.nuget\\packages\\fsharp.core\\10.0.101\\fsharp.core.10.0.101.nupkg.sha512"
+  ],
+  "logs": []
+}
