@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="KnowledgeLattice.Tests">
+    <resource name="FSharpSignatureData.KnowledgeLattice.Tests" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.KnowledgeLattice.Tests" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.KnowledgeLattice.Tests" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.KnowledgeLattice.Tests" action="remove"></resource>
+    <resource name="FSharpOptimizationData.KnowledgeLattice.Tests" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.KnowledgeLattice.Tests" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.KnowledgeLattice.Tests" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.KnowledgeLattice.Tests" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.KnowledgeLattice.Tests" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.KnowledgeLattice.Tests" action="remove"></resource>
+  </assembly>
+</linker>

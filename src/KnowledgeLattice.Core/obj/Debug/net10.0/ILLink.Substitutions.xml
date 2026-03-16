@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="KnowledgeLattice.Core">
+    <resource name="FSharpSignatureData.KnowledgeLattice.Core" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.KnowledgeLattice.Core" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.KnowledgeLattice.Core" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.KnowledgeLattice.Core" action="remove"></resource>
+    <resource name="FSharpOptimizationData.KnowledgeLattice.Core" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.KnowledgeLattice.Core" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.KnowledgeLattice.Core" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.KnowledgeLattice.Core" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.KnowledgeLattice.Core" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.KnowledgeLattice.Core" action="remove"></resource>
+  </assembly>
+</linker>

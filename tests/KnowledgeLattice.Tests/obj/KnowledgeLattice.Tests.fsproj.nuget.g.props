@@ -26,6 +26,7 @@
     <Pkgxunit Condition=" '$(Pkgxunit)' == '' ">C:\Users\ingted\.nuget\packages\xunit\2.9.3</Pkgxunit>
     <PkgMicrosoft_NET_Test_Sdk Condition=" '$(PkgMicrosoft_NET_Test_Sdk)' == '' ">C:\Users\ingted\.nuget\packages\microsoft.net.test.sdk\17.14.1</PkgMicrosoft_NET_Test_Sdk>
     <PkgFSharp_Core Condition=" '$(PkgFSharp_Core)' == '' ">C:\Users\ingted\.nuget\packages\fsharp.core\10.0.101</PkgFSharp_Core>
+    <PkgAkka_Analyzers Condition=" '$(PkgAkka_Analyzers)' == '' ">C:\Users\ingted\.nuget\packages\akka.analyzers\0.3.3</PkgAkka_Analyzers>
     <Pkgcoverlet_collector Condition=" '$(Pkgcoverlet_collector)' == '' ">C:\Users\ingted\.nuget\packages\coverlet.collector\6.0.4</Pkgcoverlet_collector>
   </PropertyGroup>
 </Project>

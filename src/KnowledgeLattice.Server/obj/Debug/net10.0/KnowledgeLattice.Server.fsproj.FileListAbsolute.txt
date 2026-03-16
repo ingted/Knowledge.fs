@@ -1,0 +1,5 @@
+G:\Knowledge.fs\src\KnowledgeLattice.Server\obj\Debug\net10.0\KnowledgeLattice.Server.fsproj.AssemblyReference.cache
+G:\Knowledge.fs\src\KnowledgeLattice.Server\obj\Debug\net10.0\KnowledgeLattice.Server.AssemblyInfoInputs.cache
+G:\Knowledge.fs\src\KnowledgeLattice.Server\obj\Debug\net10.0\KnowledgeLattice.Server.AssemblyInfo.fs
+G:\Knowledge.fs\src\KnowledgeLattice.Server\obj\Debug\net10.0\KnowledgeLattice.Server.fsproj.CoreCompileInputs.cache
+G:\Knowledge.fs\src\KnowledgeLattice.Server\obj\Debug\net10.0\KnowledgeLattice.Server.sourcelink.json

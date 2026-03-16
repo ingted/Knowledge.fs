@@ -6,7 +6,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="Library.fs" />
+    <Compile Include="Types.fs" />
+    <Compile Include="GraphManager.fs" />
+    <Compile Include="FCSWrapper.fs" />
   </ItemGroup>
 
   <ItemGroup>

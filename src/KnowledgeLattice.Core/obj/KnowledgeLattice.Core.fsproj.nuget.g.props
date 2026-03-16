@@ -14,6 +14,7 @@
     <SourceRoot Include="C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages\" />
   </ItemGroup>
   <PropertyGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <PkgSystem_Text_Json Condition=" '$(PkgSystem_Text_Json)' == '' ">C:\Users\ingted\.nuget\packages\system.text.json\10.0.1</PkgSystem_Text_Json>
     <PkgFSharp_Core Condition=" '$(PkgFSharp_Core)' == '' ">C:\Users\ingted\.nuget\packages\fsharp.core\10.0.101</PkgFSharp_Core>
     <PkgFSharp_FGL Condition=" '$(PkgFSharp_FGL)' == '' ">C:\Users\ingted\.nuget\packages\fsharp.fgl\0.0.4</PkgFSharp_FGL>
     <PkgFSharp_Compiler_Service Condition=" '$(PkgFSharp_Compiler_Service)' == '' ">C:\Users\ingted\.nuget\packages\fsharp.compiler.service\43.10.101</PkgFSharp_Compiler_Service>

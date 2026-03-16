@@ -1,0 +1,14 @@
+G:\Knowledge.fs\src\KnowledgeLattice.Core\obj\Debug\net10.0\KnowledgeLattice.Core.fsproj.AssemblyReference.cache
+G:\Knowledge.fs\src\KnowledgeLattice.Core\obj\Debug\net10.0\KnowledgeLattice.Core.AssemblyInfoInputs.cache
+G:\Knowledge.fs\src\KnowledgeLattice.Core\obj\Debug\net10.0\KnowledgeLattice.Core.AssemblyInfo.fs
+G:\Knowledge.fs\src\KnowledgeLattice.Core\obj\Debug\net10.0\KnowledgeLattice.Core.fsproj.CoreCompileInputs.cache
+G:\Knowledge.fs\src\KnowledgeLattice.Core\obj\Debug\net10.0\KnowledgeLattice.Core.sourcelink.json
+G:\Knowledge.fs\src\KnowledgeLattice.Core\bin\Debug\net10.0\KnowledgeLattice.Core.deps.json
+G:\Knowledge.fs\src\KnowledgeLattice.Core\bin\Debug\net10.0\KnowledgeLattice.Core.dll
+G:\Knowledge.fs\src\KnowledgeLattice.Core\bin\Debug\net10.0\KnowledgeLattice.Core.pdb
+G:\Knowledge.fs\src\KnowledgeLattice.Core\bin\Debug\net10.0\KnowledgeLattice.Core.xml
+G:\Knowledge.fs\src\KnowledgeLattice.Core\obj\Debug\net10.0\KnowledgeLattice.Core.dll
+G:\Knowledge.fs\src\KnowledgeLattice.Core\obj\Debug\net10.0\refint\KnowledgeLattice.Core.dll
+G:\Knowledge.fs\src\KnowledgeLattice.Core\obj\Debug\net10.0\KnowledgeLattice.Core.xml
+G:\Knowledge.fs\src\KnowledgeLattice.Core\obj\Debug\net10.0\KnowledgeLattice.Core.pdb
+G:\Knowledge.fs\src\KnowledgeLattice.Core\obj\Debug\net10.0\ref\KnowledgeLattice.Core.dll

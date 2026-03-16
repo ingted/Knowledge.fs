@@ -15,5 +15,6 @@
   </ItemGroup>
   <PropertyGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
     <PkgFSharp_Core Condition=" '$(PkgFSharp_Core)' == '' ">C:\Users\ingted\.nuget\packages\fsharp.core\10.0.101</PkgFSharp_Core>
+    <PkgAkka_Analyzers Condition=" '$(PkgAkka_Analyzers)' == '' ">C:\Users\ingted\.nuget\packages\akka.analyzers\0.3.3</PkgAkka_Analyzers>
   </PropertyGroup>
 </Project>
